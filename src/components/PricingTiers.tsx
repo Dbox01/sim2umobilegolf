@@ -102,6 +102,15 @@ const PricingTiers: React.FC = () => {
                   </div>
                 ))}
               </div>
+
+              {/* Only the enclosures that carry a real limitation set this.
+                  Sits under the dimensions because that is where someone is
+                  already weighing one enclosure against another. */}
+              {tier.note && (
+                <p className="mt-6 pt-5 border-t border-mountainGreen/10 text-sm text-gray-500 leading-relaxed">
+                  {tier.note}
+                </p>
+              )}
             </div>
           </div>
 

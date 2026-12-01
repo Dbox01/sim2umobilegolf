@@ -52,6 +52,10 @@ export const FAQS: Faq[] = [
     a: 'The outdoor enclosure takes printed panels carrying your logo or event artwork, and you are welcome to brand it. We do not print or fit the panels ourselves — ask us and we will send you the panel dimensions and the velcro requirements so your own printer can produce them. There is no charge for that and no deadline to work to. The indoor enclosure has no printable panels, so this applies to the outdoor setup only.',
   },
   {
+    q: 'Does the outdoor enclosure work during the day?',
+    a: 'Yes, and most outdoor bookings are daytime ones. The one thing to know is that no projector competes with daylight — outdoors there is no dimming the room — so for any daytime booking we run the simulation on display screens instead. The screens come with the booking at no extra cost and the golf plays exactly the same, with the shot tracking and scoring where everyone can see them. Once it is dark the projector comes out and you get the full projected image across the enclosure.',
+  },
+  {
     q: 'Can you set up indoors?',
     a: 'Yes, and it is often the better option for corporate events. The Corporate Indoor enclosure is designed for conference venues, foyers and exhibition stands, with a footprint that fits standard ceiling heights.',
   },

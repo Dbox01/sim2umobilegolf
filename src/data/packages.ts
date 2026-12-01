@@ -14,6 +14,14 @@ export interface Tier {
   setupTime: string
   bestFor: string[]
   /**
+   * A constraint on this enclosure that someone should know BEFORE they pick
+   * it, not on the day. Renders under the dimensions on the Packages page.
+   *
+   * Only set it where there is a real limitation. A note on every tier is
+   * noise, and the reader stops seeing the one that matters.
+   */
+  note?: string
+  /**
    * Draws the badge — "Most Booked" on the home page cards, "POPULAR" on the
    * pricing selector.
    *
@@ -58,6 +66,11 @@ export const TIERS: Tier[] = [
     durations: [4, 5, 6, 7, 8],
     setupTime: '2 hours',
     bestFor: ['Weddings', 'Estate events', 'Golf days', 'Large guest lists'],
+    /* Daylight beats every projector made, and outdoors there is no dimming
+       the room. Saying so here rather than on the day: an organiser who has
+       pictured a projected fairway and gets a screen has been disappointed,
+       even though the golf is identical and the screen is easier to see. */
+    note: 'Daytime events run on display screens rather than a projector — no projector competes with daylight outdoors. The screens come with the booking, and after dark we project.',
   },
   {
     id: 'corporate',
